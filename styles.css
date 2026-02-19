@@ -1,0 +1,26 @@
+a {
+  text-decoration: none;
+}
+a:link {
+  color: pink;
+}
+
+a:visited {
+  color: brown
+}
+
+a:hover{
+  color: orange;
+}
+
+a:focus {
+  outline: purple;
+}
+
+a:visited{
+  color: green;
+}
+
+a:active {
+  color: indigo;
+}
